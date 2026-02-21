@@ -1,7 +1,7 @@
 #  NoteVault — Multi-Container Docker Compose App
 
 A full-stack note-taking web application demonstrating multi-container orchestration with Docker Compose.
-This project was built as a **lab assignment for the DevOps Fundamentals course**, covering:
+This project was built as a **lab assignment for the DevOps Fundamentals**, covering:
 - Writing `Dockerfile`s for multiple services
 - Defining multi-service environments with `docker-compose.yml`
 - Container networking via Docker bridge networks
